@@ -1,0 +1,6 @@
+{
+  "name": "GEONEXUS",
+  "description": "Media pembelajaran matematika interaktif Transformasi Geometri untuk SMA Kelas XII — The Future of Geometry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
